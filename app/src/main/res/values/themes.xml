@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ModularMVIUniversityApp" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

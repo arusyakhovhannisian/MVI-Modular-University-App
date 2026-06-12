@@ -1,0 +1,9 @@
+<resources>
+    <string name="university_list_title">University List</string>
+    <string name="university_list_screen_title">Universities</string>
+    <string name="university_list_empty_title">No cached universities yet</string>
+    <string name="university_list_empty_body">Launch triggers a remote fetch and stores the result in Room.</string>
+    <string name="university_list_retry">Try again</string>
+    <string name="university_list_unknown_state">Unknown state/province</string>
+    <string name="university_list_website_label">Website</string>
+</resources>
